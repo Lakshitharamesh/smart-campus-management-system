@@ -1,0 +1,17 @@
+# Build artifacts & dependencies
+node_modules/
+dist/
+target/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
